@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# Call Center Performance Dashboard
+# ==========================================
+
+# Original source files
+/01-call-center-performance-dashboard/*/data/raw/*
+
+# Source documentation
+!/01-call-center-performance-dashboard/*/data/raw/README.md
+
+# Temporary Microsoft Office files
+~$*
