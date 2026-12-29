@@ -17,10 +17,17 @@ Analicé el desempeño de la Línea 195 de Bogotá y del centro de contactos de 
 
 Para explorar los informes, descarga los archivos `.pbix` y ábrelos en Power BI Desktop.
 
-### Hallazgos destacados
+### 🇨🇴 Línea 195 de Bogotá · Enero a septiembre de 2026
 
-- **Bogotá.** El asistente virtual Alex gestionó el 21,39 % de las 194.747 llamadas de la Línea 195. En los tres canales analizados, Anticorrupción tuvo la mayor tasa de abandono (6,06 %) y C2C registró el mayor número de abandonos (274).
-- **Panamá.** De las 4.998.425 llamadas ofrecidas, el 91,57 % fue contestado y el 8,18 % se abandonó. El servicio `CITAS_MEDICAS_CORE` concentró el 94,28 % de los abandonos del centro.
+El asistente virtual Alex gestionó el **21,39 % de las 194.747 llamadas** de la Línea 195. En los tres canales analizados, Anticorrupción tuvo la mayor tasa de abandono (6,06 %) y C2C registró el mayor número de abandonos (274).
+
+![Dashboard de la Línea 195 de Bogotá con la participación mensual de Alex y la tasa de abandono por canal](01-call-center-performance-dashboard/colombia-linea-195/dashboard/linea_195_2026.png)
+
+### 🇵🇦 Caja del Seguro Social de Panamá · 2019
+
+De las **4.998.425 llamadas ofrecidas**, el 91,57 % fue contestado y el 8,18 % se abandonó. El servicio `CITAS_MEDICAS_CORE` concentró el 94,28 % de los abandonos del centro.
+
+![Dashboard de la CSS de Panamá con la tasa de abandono mensual, los indicadores de atención y el detalle por servicio](01-call-center-performance-dashboard/panama-css/dashboard/call_center_panama_2019.png)
 
 ## Herramientas
 
